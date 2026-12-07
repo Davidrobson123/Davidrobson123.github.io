@@ -208,19 +208,19 @@
 "saved": "2026-12-06 23:18 UTC"
 },
 "2026_13_DAL_SEA": {
-"hw": 0.7139,
+"hw": 0.7039,
 "a": 23,
 "h": 30,
 "topA": {
 "n": "Javonte Williams",
 "pos": "RB",
-"p": 0.594
+"p": 0.61
 },
 "topH": {
-"n": "Zach Charbonnet",
-"pos": "RB",
-"p": 0.444
+"n": "AJ Barner",
+"pos": "TE",
+"p": 0.438
 },
-"saved": "2026-12-06 23:18 UTC"
+"saved": "2026-12-07 07:56 UTC"
 }
 }
