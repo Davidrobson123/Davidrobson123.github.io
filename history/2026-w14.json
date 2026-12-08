@@ -1,0 +1,242 @@
+{
+"2026_14_MIN_NE": {
+"hw": 0.3272,
+"a": 23,
+"h": 17,
+"topA": {
+"n": "Aaron Jones",
+"pos": "RB",
+"p": 0.438
+},
+"topH": {
+"n": "Rhamondre Stevenson",
+"pos": "RB",
+"p": 0.411
+},
+"saved": "2026-12-08 07:40 UTC"
+},
+"2026_14_TB_BAL": {
+"hw": 0.5786,
+"a": 20,
+"h": 23,
+"topA": {
+"n": "Bucky Irving",
+"pos": "RB",
+"p": 0.581
+},
+"topH": {
+"n": "Derrick Henry",
+"pos": "RB",
+"p": 0.631
+},
+"saved": "2026-12-08 07:40 UTC"
+},
+"2026_14_NO_CAR": {
+"hw": 0.6859,
+"a": 20,
+"h": 26,
+"topA": {
+"n": "Travis Etienne",
+"pos": "RB",
+"p": 0.298
+},
+"topH": {
+"n": "Chuba Hubbard",
+"pos": "RB",
+"p": 0.672
+},
+"saved": "2026-12-08 07:40 UTC"
+},
+"2026_14_ATL_CLE": {
+"hw": 0.6548,
+"a": 16,
+"h": 20,
+"topA": {
+"n": "Bijan Robinson",
+"pos": "RB",
+"p": 0.482
+},
+"topH": {
+"n": "Quinshon Judkins",
+"pos": "RB",
+"p": 0.453
+},
+"saved": "2026-12-08 07:40 UTC"
+},
+"2026_14_TEN_DET": {
+"hw": 0.7377,
+"a": 23,
+"h": 31,
+"topA": {
+"n": "Tony Pollard",
+"pos": "RB",
+"p": 0.606
+},
+"topH": {
+"n": "Jahmyr Gibbs",
+"pos": "RB",
+"p": 0.792
+},
+"saved": "2026-12-08 07:40 UTC"
+},
+"2026_14_CHI_MIA": {
+"hw": 0.0845,
+"a": 30,
+"h": 13,
+"topA": {
+"n": "D'Andre Swift",
+"pos": "RB",
+"p": 0.542
+},
+"topH": {
+"n": "Ollie Gordon II",
+"pos": "RB",
+"p": 0.285
+},
+"saved": "2026-12-08 07:40 UTC"
+},
+"2026_14_DEN_NYJ": {
+"hw": 0.3905,
+"a": 23,
+"h": 20,
+"topA": {
+"n": "Jonah Coleman",
+"pos": "RB",
+"p": 0.494
+},
+"topH": {
+"n": "Breece Hall",
+"pos": "RB",
+"p": 0.314
+},
+"saved": "2026-12-08 07:40 UTC"
+},
+"2026_14_IND_PHI": {
+"hw": 0.6036,
+"a": 20,
+"h": 23,
+"topA": {
+"n": "Jonathan Taylor",
+"pos": "RB",
+"p": 0.456
+},
+"topH": {
+"n": "Saquon Barkley",
+"pos": "RB",
+"p": 0.472
+},
+"saved": "2026-12-08 07:40 UTC"
+},
+"2026_14_HOU_WAS": {
+"hw": 0.4193,
+"a": 24,
+"h": 20,
+"topA": {
+"n": "Nico Collins",
+"pos": "WR",
+"p": 0.333
+},
+"topH": {
+"n": "Jacory Croskey-Merritt",
+"pos": "RB",
+"p": 0.391
+},
+"saved": "2026-12-08 07:40 UTC"
+},
+"2026_14_LAC_LV": {
+"hw": 0.6178,
+"a": 20,
+"h": 23,
+"topA": {
+"n": "Omarion Hampton",
+"pos": "RB",
+"p": 0.455
+},
+"topH": {
+"n": "Ashton Jeanty",
+"pos": "RB",
+"p": 0.443
+},
+"saved": "2026-12-08 07:40 UTC"
+},
+"2026_14_KC_CIN": {
+"hw": 0.3974,
+"a": 26,
+"h": 23,
+"topA": {
+"n": "Kenneth Walker III",
+"pos": "RB",
+"p": 0.478
+},
+"topH": {
+"n": "Chase Brown",
+"pos": "RB",
+"p": 0.348
+},
+"saved": "2026-12-08 07:40 UTC"
+},
+"2026_14_NYG_SEA": {
+"hw": 0.7374,
+"a": 16,
+"h": 24,
+"topA": {
+"n": "Devin Singletary",
+"pos": "RB",
+"p": 0.374
+},
+"topH": {
+"n": "Zach Charbonnet",
+"pos": "RB",
+"p": 0.5
+},
+"saved": "2026-12-08 07:40 UTC"
+},
+"2026_14_LA_SF": {
+"hw": 0.6732,
+"a": 20,
+"h": 27,
+"topA": {
+"n": "Kyren Williams",
+"pos": "RB",
+"p": 0.434
+},
+"topH": {
+"n": "Christian McCaffrey",
+"pos": "RB",
+"p": 0.553
+},
+"saved": "2026-12-08 07:40 UTC"
+},
+"2026_14_BUF_GB": {
+"hw": 0.4259,
+"a": 27,
+"h": 24,
+"topA": {
+"n": "James Cook",
+"pos": "RB",
+"p": 0.601
+},
+"topH": {
+"n": "Josh Jacobs",
+"pos": "RB",
+"p": 0.414
+},
+"saved": "2026-12-08 07:40 UTC"
+},
+"2026_14_PIT_JAX": {
+"hw": 0.7025,
+"a": 17,
+"h": 23,
+"topA": {
+"n": "Jaylen Warren",
+"pos": "RB",
+"p": 0.261
+},
+"topH": {
+"n": "Chris Rodriguez Jr.",
+"pos": "RB",
+"p": 0.473
+},
+"saved": "2026-12-08 07:40 UTC"
+}
+}
