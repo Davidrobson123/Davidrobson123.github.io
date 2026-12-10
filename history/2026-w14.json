@@ -6,14 +6,14 @@
 "topA": {
 "n": "Aaron Jones",
 "pos": "RB",
-"p": 0.424
+"p": 0.429
 },
 "topH": {
 "n": "Rhamondre Stevenson",
 "pos": "RB",
-"p": 0.402
+"p": 0.411
 },
-"saved": "2026-12-09 20:43 UTC"
+"saved": "2026-12-10 09:31 UTC"
 },
 "2026_14_TB_BAL": {
 "hw": 0.5786,
@@ -22,14 +22,14 @@
 "topA": {
 "n": "Bucky Irving",
 "pos": "RB",
-"p": 0.586
+"p": 0.588
 },
 "topH": {
 "n": "Derrick Henry",
 "pos": "RB",
-"p": 0.614
+"p": 0.616
 },
-"saved": "2026-12-09 20:43 UTC"
+"saved": "2026-12-10 09:31 UTC"
 },
 "2026_14_NO_CAR": {
 "hw": 0.6859,
@@ -38,30 +38,30 @@
 "topA": {
 "n": "Travis Etienne",
 "pos": "RB",
-"p": 0.302
+"p": 0.299
 },
 "topH": {
 "n": "Chuba Hubbard",
 "pos": "RB",
-"p": 0.666
+"p": 0.663
 },
-"saved": "2026-12-09 20:43 UTC"
+"saved": "2026-12-10 09:31 UTC"
 },
 "2026_14_ATL_CLE": {
-"hw": 0.6145,
+"hw": 0.6009,
 "a": 16,
 "h": 20,
 "topA": {
 "n": "Bijan Robinson",
 "pos": "RB",
-"p": 0.479
+"p": 0.489
 },
 "topH": {
 "n": "Quinshon Judkins",
 "pos": "RB",
-"p": 0.436
+"p": 0.428
 },
-"saved": "2026-12-09 20:43 UTC"
+"saved": "2026-12-10 09:31 UTC"
 },
 "2026_14_TEN_DET": {
 "hw": 0.7759,
@@ -70,14 +70,14 @@
 "topA": {
 "n": "Tony Pollard",
 "pos": "RB",
-"p": 0.602
+"p": 0.597
 },
 "topH": {
 "n": "Jahmyr Gibbs",
 "pos": "RB",
-"p": 0.794
+"p": 0.802
 },
-"saved": "2026-12-09 20:43 UTC"
+"saved": "2026-12-10 09:31 UTC"
 },
 "2026_14_CHI_MIA": {
 "hw": 0.0965,
@@ -86,14 +86,14 @@
 "topA": {
 "n": "D'Andre Swift",
 "pos": "RB",
-"p": 0.512
+"p": 0.513
 },
 "topH": {
 "n": "Ollie Gordon II",
 "pos": "RB",
-"p": 0.266
+"p": 0.268
 },
-"saved": "2026-12-09 20:43 UTC"
+"saved": "2026-12-10 09:31 UTC"
 },
 "2026_14_DEN_NYJ": {
 "hw": 0.3905,
@@ -102,14 +102,14 @@
 "topA": {
 "n": "Jonah Coleman",
 "pos": "RB",
-"p": 0.499
+"p": 0.495
 },
 "topH": {
 "n": "Breece Hall",
 "pos": "RB",
-"p": 0.288
+"p": 0.285
 },
-"saved": "2026-12-09 20:43 UTC"
+"saved": "2026-12-10 09:31 UTC"
 },
 "2026_14_IND_PHI": {
 "hw": 0.5855,
@@ -118,46 +118,46 @@
 "topA": {
 "n": "Jonathan Taylor",
 "pos": "RB",
-"p": 0.459
+"p": 0.455
 },
 "topH": {
 "n": "Saquon Barkley",
 "pos": "RB",
-"p": 0.473
+"p": 0.472
 },
-"saved": "2026-12-09 20:43 UTC"
+"saved": "2026-12-10 09:31 UTC"
 },
 "2026_14_HOU_WAS": {
 "hw": 0.401,
 "a": 24,
 "h": 20,
 "topA": {
-"n": "Nico Collins",
-"pos": "WR",
-"p": 0.306
+"n": "Woody Marks",
+"pos": "RB",
+"p": 0.309
 },
 "topH": {
 "n": "Jacory Croskey-Merritt",
 "pos": "RB",
-"p": 0.385
+"p": 0.393
 },
-"saved": "2026-12-09 20:43 UTC"
+"saved": "2026-12-10 09:31 UTC"
 },
 "2026_14_LAC_LV": {
-"hw": 0.5976,
+"hw": 0.5855,
 "a": 20,
 "h": 23,
 "topA": {
 "n": "Omarion Hampton",
 "pos": "RB",
-"p": 0.389
+"p": 0.4
 },
 "topH": {
 "n": "Ashton Jeanty",
 "pos": "RB",
-"p": 0.413
+"p": 0.412
 },
-"saved": "2026-12-09 20:43 UTC"
+"saved": "2026-12-10 09:31 UTC"
 },
 "2026_14_KC_CIN": {
 "hw": 0.4143,
@@ -166,30 +166,30 @@
 "topA": {
 "n": "Kenneth Walker III",
 "pos": "RB",
-"p": 0.469
+"p": 0.474
 },
 "topH": {
 "n": "Chase Brown",
 "pos": "RB",
-"p": 0.328
+"p": 0.331
 },
-"saved": "2026-12-09 20:43 UTC"
+"saved": "2026-12-10 09:31 UTC"
 },
 "2026_14_NYG_SEA": {
-"hw": 0.7192,
-"a": 17,
+"hw": 0.7374,
+"a": 16,
 "h": 24,
 "topA": {
 "n": "Cam Skattebo",
 "pos": "RB",
-"p": 0.306
+"p": 0.301
 },
 "topH": {
 "n": "Zach Charbonnet",
 "pos": "RB",
-"p": 0.442
+"p": 0.447
 },
-"saved": "2026-12-09 20:43 UTC"
+"saved": "2026-12-10 09:31 UTC"
 },
 "2026_14_LA_SF": {
 "hw": 0.6732,
@@ -198,14 +198,14 @@
 "topA": {
 "n": "Kyren Williams",
 "pos": "RB",
-"p": 0.439
+"p": 0.437
 },
 "topH": {
 "n": "Christian McCaffrey",
 "pos": "RB",
-"p": 0.552
+"p": 0.553
 },
-"saved": "2026-12-09 20:43 UTC"
+"saved": "2026-12-10 09:31 UTC"
 },
 "2026_14_BUF_GB": {
 "hw": 0.4259,
@@ -219,9 +219,9 @@
 "topH": {
 "n": "Josh Jacobs",
 "pos": "RB",
-"p": 0.369
+"p": 0.363
 },
-"saved": "2026-12-09 20:43 UTC"
+"saved": "2026-12-10 09:31 UTC"
 },
 "2026_14_PIT_JAX": {
 "hw": 0.7091,
@@ -230,13 +230,13 @@
 "topA": {
 "n": "Jaylen Warren",
 "pos": "RB",
-"p": 0.242
+"p": 0.244
 },
 "topH": {
 "n": "Bhayshul Tuten",
 "pos": "RB",
-"p": 0.354
+"p": 0.357
 },
-"saved": "2026-12-09 20:43 UTC"
+"saved": "2026-12-10 09:31 UTC"
 }
 }
