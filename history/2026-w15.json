@@ -22,14 +22,14 @@
 "topA": {
 "n": "Zach Charbonnet",
 "pos": "RB",
-"p": 0.499
+"p": 0.503
 },
 "topH": {
 "n": "Saquon Barkley",
 "pos": "RB",
-"p": 0.263
+"p": 0.272
 },
-"saved": "2026-12-18 01:28 UTC"
+"saved": "2026-12-18 08:06 UTC"
 },
 "2026_15_CHI_BUF": {
 "hw": 0.6055,
@@ -38,14 +38,14 @@
 "topA": {
 "n": "D'Andre Swift",
 "pos": "RB",
-"p": 0.433
+"p": 0.454
 },
 "topH": {
 "n": "James Cook",
 "pos": "RB",
-"p": 0.601
+"p": 0.602
 },
-"saved": "2026-12-18 01:28 UTC"
+"saved": "2026-12-18 08:06 UTC"
 },
 "2026_15_CIN_CAR": {
 "hw": 0.3987,
@@ -59,9 +59,9 @@
 "topH": {
 "n": "Chuba Hubbard",
 "pos": "RB",
-"p": 0.682
+"p": 0.686
 },
-"saved": "2026-12-18 01:28 UTC"
+"saved": "2026-12-18 08:06 UTC"
 },
 "2026_15_MIA_GB": {
 "hw": 0.8752,
@@ -70,14 +70,14 @@
 "topA": {
 "n": "Ollie Gordon II",
 "pos": "RB",
-"p": 0.27
+"p": 0.275
 },
 "topH": {
 "n": "Josh Jacobs",
 "pos": "RB",
-"p": 0.516
+"p": 0.508
 },
-"saved": "2026-12-18 01:28 UTC"
+"saved": "2026-12-18 08:06 UTC"
 },
 "2026_15_JAX_HOU": {
 "hw": 0.5957,
@@ -86,14 +86,14 @@
 "topA": {
 "n": "Bhayshul Tuten",
 "pos": "RB",
-"p": 0.346
+"p": 0.34
 },
 "topH": {
 "n": "Woody Marks",
 "pos": "RB",
-"p": 0.364
+"p": 0.374
 },
-"saved": "2026-12-18 01:28 UTC"
+"saved": "2026-12-18 08:06 UTC"
 },
 "2026_15_CLE_NYG": {
 "hw": 0.6039,
@@ -102,14 +102,14 @@
 "topA": {
 "n": "Quinshon Judkins",
 "pos": "RB",
-"p": 0.357
+"p": 0.36
 },
 "topH": {
 "n": "Cam Skattebo",
 "pos": "RB",
-"p": 0.345
+"p": 0.338
 },
-"saved": "2026-12-18 01:28 UTC"
+"saved": "2026-12-18 08:06 UTC"
 },
 "2026_15_BAL_PIT": {
 "hw": 0.5798,
@@ -118,14 +118,14 @@
 "topA": {
 "n": "Derrick Henry",
 "pos": "RB",
-"p": 0.487
+"p": 0.49
 },
 "topH": {
 "n": "Jaylen Warren",
 "pos": "RB",
-"p": 0.322
+"p": 0.324
 },
-"saved": "2026-12-18 01:28 UTC"
+"saved": "2026-12-18 08:06 UTC"
 },
 "2026_15_NO_TB": {
 "hw": 0.7068,
@@ -134,14 +134,14 @@
 "topA": {
 "n": "Travis Etienne",
 "pos": "RB",
-"p": 0.31
+"p": 0.312
 },
 "topH": {
 "n": "Bucky Irving",
 "pos": "RB",
 "p": 0.646
 },
-"saved": "2026-12-18 01:28 UTC"
+"saved": "2026-12-18 08:06 UTC"
 },
 "2026_15_IND_TEN": {
 "hw": 0.4632,
@@ -150,14 +150,14 @@
 "topA": {
 "n": "Jonathan Taylor",
 "pos": "RB",
-"p": 0.533
+"p": 0.537
 },
 "topH": {
 "n": "Tony Pollard",
 "pos": "RB",
-"p": 0.549
+"p": 0.55
 },
-"saved": "2026-12-18 01:28 UTC"
+"saved": "2026-12-18 08:06 UTC"
 },
 "2026_15_ATL_WAS": {
 "hw": 0.6743,
@@ -166,14 +166,14 @@
 "topA": {
 "n": "Bijan Robinson",
 "pos": "RB",
-"p": 0.499
+"p": 0.5
 },
 "topH": {
 "n": "Jacory Croskey-Merritt",
 "pos": "RB",
-"p": 0.47
+"p": 0.468
 },
-"saved": "2026-12-18 01:28 UTC"
+"saved": "2026-12-18 08:06 UTC"
 },
 "2026_15_NYJ_ARI": {
 "hw": 0.3238,
@@ -182,14 +182,14 @@
 "topA": {
 "n": "Breece Hall",
 "pos": "RB",
-"p": 0.345
+"p": 0.344
 },
 "topH": {
 "n": "Tyler Allgeier",
 "pos": "RB",
-"p": 0.387
+"p": 0.392
 },
-"saved": "2026-12-18 01:28 UTC"
+"saved": "2026-12-18 08:06 UTC"
 },
 "2026_15_DAL_LA": {
 "hw": 0.6062,
@@ -198,14 +198,14 @@
 "topA": {
 "n": "Javonte Williams",
 "pos": "RB",
-"p": 0.586
+"p": 0.577
 },
 "topH": {
 "n": "Kyren Williams",
 "pos": "RB",
-"p": 0.535
+"p": 0.533
 },
-"saved": "2026-12-18 01:28 UTC"
+"saved": "2026-12-18 08:06 UTC"
 },
 "2026_15_DEN_LV": {
 "hw": 0.2879,
@@ -214,14 +214,14 @@
 "topA": {
 "n": "Jonah Coleman",
 "pos": "RB",
-"p": 0.563
+"p": 0.57
 },
 "topH": {
 "n": "Ashton Jeanty",
 "pos": "RB",
-"p": 0.344
+"p": 0.346
 },
-"saved": "2026-12-18 01:28 UTC"
+"saved": "2026-12-18 08:06 UTC"
 },
 "2026_15_DET_MIN": {
 "hw": 0.6283,
@@ -230,14 +230,14 @@
 "topA": {
 "n": "Jahmyr Gibbs",
 "pos": "RB",
-"p": 0.495
+"p": 0.49
 },
 "topH": {
 "n": "Aaron Jones",
 "pos": "RB",
-"p": 0.514
+"p": 0.519
 },
-"saved": "2026-12-18 01:28 UTC"
+"saved": "2026-12-18 08:06 UTC"
 },
 "2026_15_NE_KC": {
 "hw": 0.8201,
@@ -251,8 +251,8 @@
 "topH": {
 "n": "Kenneth Walker III",
 "pos": "RB",
-"p": 0.442
+"p": 0.446
 },
-"saved": "2026-12-18 01:28 UTC"
+"saved": "2026-12-18 08:06 UTC"
 }
 }
