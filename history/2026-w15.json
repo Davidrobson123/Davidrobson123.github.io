@@ -176,20 +176,20 @@
 "saved": "2026-12-20 14:26 UTC"
 },
 "2026_15_NYJ_ARI": {
-"hw": 0.3483,
-"a": 24,
-"h": 20,
+"hw": 0.3465,
+"a": 23,
+"h": 19,
 "topA": {
 "n": "Breece Hall",
 "pos": "RB",
-"p": 0.338
+"p": 0.327
 },
 "topH": {
 "n": "Tyler Allgeier",
 "pos": "RB",
-"p": 0.399
+"p": 0.383
 },
-"saved": "2026-12-20 14:26 UTC"
+"saved": "2026-12-20 19:17 UTC"
 },
 "2026_15_DAL_LA": {
 "hw": 0.6062,
@@ -198,46 +198,46 @@
 "topA": {
 "n": "Javonte Williams",
 "pos": "RB",
-"p": 0.588
+"p": 0.562
 },
 "topH": {
 "n": "Kyren Williams",
 "pos": "RB",
-"p": 0.535
+"p": 0.53
 },
-"saved": "2026-12-20 14:26 UTC"
+"saved": "2026-12-20 19:17 UTC"
 },
 "2026_15_DEN_LV": {
-"hw": 0.2994,
+"hw": 0.2852,
 "a": 27,
-"h": 20,
+"h": 19,
 "topA": {
 "n": "Jonah Coleman",
 "pos": "RB",
-"p": 0.557
+"p": 0.555
 },
 "topH": {
 "n": "Ashton Jeanty",
 "pos": "RB",
-"p": 0.349
+"p": 0.338
 },
-"saved": "2026-12-20 14:26 UTC"
+"saved": "2026-12-20 19:17 UTC"
 },
 "2026_15_DET_MIN": {
-"hw": 0.6367,
+"hw": 0.6109,
 "a": 20,
 "h": 24,
 "topA": {
 "n": "Jahmyr Gibbs",
 "pos": "RB",
-"p": 0.624
+"p": 0.628
 },
 "topH": {
 "n": "Aaron Jones",
 "pos": "RB",
-"p": 0.517
+"p": 0.514
 },
-"saved": "2026-12-20 14:26 UTC"
+"saved": "2026-12-20 19:17 UTC"
 },
 "2026_15_NE_KC": {
 "hw": 0.8201,
@@ -246,13 +246,13 @@
 "topA": {
 "n": "Rhamondre Stevenson",
 "pos": "RB",
-"p": 0.329
+"p": 0.326
 },
 "topH": {
 "n": "Kenneth Walker III",
 "pos": "RB",
-"p": 0.445
+"p": 0.444
 },
-"saved": "2026-12-20 14:26 UTC"
+"saved": "2026-12-20 19:17 UTC"
 }
 }
