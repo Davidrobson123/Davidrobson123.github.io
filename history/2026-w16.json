@@ -16,20 +16,20 @@
 "saved": "2026-12-24 22:47 UTC"
 },
 "2026_16_GB_CHI": {
-"hw": 0.5875,
-"a": 23,
+"hw": 0.6042,
+"a": 21,
 "h": 26,
 "topA": {
 "n": "Josh Jacobs",
 "pos": "RB",
-"p": 0.402
+"p": 0.396
 },
 "topH": {
 "n": "D'Andre Swift",
 "pos": "RB",
-"p": 0.465
+"p": 0.471
 },
-"saved": "2026-12-25 03:02 UTC"
+"saved": "2026-12-25 10:20 UTC"
 },
 "2026_16_BUF_DEN": {
 "hw": 0.3972,
@@ -38,14 +38,14 @@
 "topA": {
 "n": "James Cook",
 "pos": "RB",
-"p": 0.496
+"p": 0.49
 },
 "topH": {
 "n": "Jonah Coleman",
 "pos": "RB",
-"p": 0.496
+"p": 0.495
 },
-"saved": "2026-12-25 03:02 UTC"
+"saved": "2026-12-25 10:20 UTC"
 },
 "2026_16_LA_SEA": {
 "hw": 0.6211,
@@ -57,11 +57,11 @@
 "p": 0.381
 },
 "topH": {
-"n": "Zach Charbonnet",
+"n": "Emanuel Wilson",
 "pos": "RB",
-"p": 0.399
+"p": 0.456
 },
-"saved": "2026-12-25 03:02 UTC"
+"saved": "2026-12-25 10:20 UTC"
 },
 "2026_16_TB_ATL": {
 "hw": 0.3892,
@@ -70,14 +70,14 @@
 "topA": {
 "n": "Bucky Irving",
 "pos": "RB",
-"p": 0.577
+"p": 0.588
 },
 "topH": {
 "n": "Bijan Robinson",
 "pos": "RB",
-"p": 0.395
+"p": 0.392
 },
-"saved": "2026-12-25 03:02 UTC"
+"saved": "2026-12-25 10:20 UTC"
 },
 "2026_16_CLE_BAL": {
 "hw": 0.6001,
@@ -86,14 +86,14 @@
 "topA": {
 "n": "Quinshon Judkins",
 "pos": "RB",
-"p": 0.259
+"p": 0.257
 },
 "topH": {
 "n": "Derrick Henry",
 "pos": "RB",
-"p": 0.576
+"p": 0.581
 },
-"saved": "2026-12-25 03:02 UTC"
+"saved": "2026-12-25 10:20 UTC"
 },
 "2026_16_CIN_IND": {
 "hw": 0.2832,
@@ -102,14 +102,14 @@
 "topA": {
 "n": "Chase Brown",
 "pos": "RB",
-"p": 0.451
+"p": 0.449
 },
 "topH": {
 "n": "Jonathan Taylor",
 "pos": "RB",
-"p": 0.54
+"p": 0.532
 },
-"saved": "2026-12-25 03:02 UTC"
+"saved": "2026-12-25 10:20 UTC"
 },
 "2026_16_LAC_MIA": {
 "hw": 0.3556,
@@ -123,9 +123,9 @@
 "topH": {
 "n": "Ollie Gordon II",
 "pos": "RB",
-"p": 0.309
+"p": 0.313
 },
-"saved": "2026-12-25 03:02 UTC"
+"saved": "2026-12-25 10:20 UTC"
 },
 "2026_16_WAS_MIN": {
 "hw": 0.7195,
@@ -134,14 +134,14 @@
 "topA": {
 "n": "Jacory Croskey-Merritt",
 "pos": "RB",
-"p": 0.313
+"p": 0.311
 },
 "topH": {
 "n": "Aaron Jones",
 "pos": "RB",
-"p": 0.462
+"p": 0.461
 },
-"saved": "2026-12-25 03:02 UTC"
+"saved": "2026-12-25 10:20 UTC"
 },
 "2026_16_ARI_NO": {
 "hw": 0.7089,
@@ -150,14 +150,14 @@
 "topA": {
 "n": "Tyler Allgeier",
 "pos": "RB",
-"p": 0.327
+"p": 0.323
 },
 "topH": {
 "n": "Travis Etienne",
 "pos": "RB",
-"p": 0.494
+"p": 0.501
 },
-"saved": "2026-12-25 03:02 UTC"
+"saved": "2026-12-25 10:20 UTC"
 },
 "2026_16_NE_NYJ": {
 "hw": 0.5896,
@@ -166,14 +166,14 @@
 "topA": {
 "n": "Rhamondre Stevenson",
 "pos": "RB",
-"p": 0.474
+"p": 0.477
 },
 "topH": {
 "n": "Braelon Allen",
 "pos": "RB",
-"p": 0.307
+"p": 0.306
 },
-"saved": "2026-12-25 03:02 UTC"
+"saved": "2026-12-25 10:20 UTC"
 },
 "2026_16_CAR_PIT": {
 "hw": 0.4016,
@@ -182,14 +182,14 @@
 "topA": {
 "n": "Chuba Hubbard",
 "pos": "RB",
-"p": 0.609
+"p": 0.606
 },
 "topH": {
 "n": "Jaylen Warren",
 "pos": "RB",
-"p": 0.322
+"p": 0.314
 },
-"saved": "2026-12-25 03:02 UTC"
+"saved": "2026-12-25 10:20 UTC"
 },
 "2026_16_TEN_LV": {
 "hw": 0.596,
@@ -198,14 +198,14 @@
 "topA": {
 "n": "Tony Pollard",
 "pos": "RB",
-"p": 0.55
+"p": 0.545
 },
 "topH": {
 "n": "Ashton Jeanty",
 "pos": "RB",
-"p": 0.463
+"p": 0.465
 },
-"saved": "2026-12-25 03:02 UTC"
+"saved": "2026-12-25 10:20 UTC"
 },
 "2026_16_SF_KC": {
 "hw": 0.4037,
@@ -214,14 +214,14 @@
 "topA": {
 "n": "Christian McCaffrey",
 "pos": "RB",
-"p": 0.457
+"p": 0.464
 },
 "topH": {
 "n": "Kenneth Walker III",
 "pos": "RB",
-"p": 0.488
+"p": 0.492
 },
-"saved": "2026-12-25 03:02 UTC"
+"saved": "2026-12-25 10:20 UTC"
 },
 "2026_16_JAX_DAL": {
 "hw": 0.3876,
@@ -235,9 +235,9 @@
 "topH": {
 "n": "Javonte Williams",
 "pos": "RB",
-"p": 0.602
+"p": 0.609
 },
-"saved": "2026-12-25 03:02 UTC"
+"saved": "2026-12-25 10:20 UTC"
 },
 "2026_16_NYG_DET": {
 "hw": 0.6896,
@@ -246,13 +246,13 @@
 "topA": {
 "n": "Cam Skattebo",
 "pos": "RB",
-"p": 0.383
+"p": 0.38
 },
 "topH": {
 "n": "Jahmyr Gibbs",
 "pos": "RB",
-"p": 0.676
+"p": 0.677
 },
-"saved": "2026-12-25 03:02 UTC"
+"saved": "2026-12-25 10:20 UTC"
 }
 }
